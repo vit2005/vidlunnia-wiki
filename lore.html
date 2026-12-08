@@ -42,6 +42,10 @@ a{color:var(--acc)}
 .chip{font:15px "Alegreya Sans",sans-serif;min-height:40px;padding:6px 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
 .chip small{color:var(--mut);margin-left:4px}.chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}.chip.on small{color:inherit;opacity:.7}
 .cnt{color:var(--mut);font-size:14px}
+.r0{--rar:light-dark(#8a8290,#8f879a)}.r1{--rar:light-dark(#2f6fb3,#5aa2ec)}.r2{--rar:light-dark(#7d3fb0,#b57ee6)}.r3{--rar:light-dark(#b07a00,#f2c14e)}
+.card.r0,.card.r1,.card.r2,.card.r3{border-bottom:4px solid var(--rar)}
+.gem{display:inline-block;width:10px;height:10px;transform:rotate(45deg);background:var(--rar);margin-right:8px;vertical-align:0}
+.tags .rar{border-color:var(--rar);color:var(--rar)}
 .page{display:none;max-width:1100px;margin:0 auto;padding:16px 0 64px}.page:target{display:block}body:has(.page:target) .index{display:none}
 .back{display:inline-block;padding:10px 0;font-weight:700;text-decoration:none}
 .top{display:flex;gap:32px;flex-wrap:wrap;margin-top:8px}
